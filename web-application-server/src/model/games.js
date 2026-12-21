@@ -57,4 +57,14 @@ export async function playMove(id, move) {
   const game = getGame(id);
   checkOngoing(game);
   const result = await validateMove(game.board.toFen(), move);
-  if (!result.legal) throw new
+  if (!result.legal) throw new IllegalMoveError(`The move ${move.from}-${move.to} is not legal`);
+  return update(game, move, result);
+}
+
+export async function playEngineMove(id, depth) {
+  const game = getGame(id);
+  checkOngoing(game);
+  const result = await engineMove(game.board.toFen(), depth);
+  return update(game, result.move, result);
+}
+// FINIS Task 1
