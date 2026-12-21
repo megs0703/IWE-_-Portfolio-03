@@ -5,6 +5,7 @@
 
 localhost:8443 {
 	root * web-server
+	rewrite / /static/client-view/
 	file_server /static/*
 	tls internal
 

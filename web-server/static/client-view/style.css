@@ -1,0 +1,72 @@
+:root {
+  --light-square: #eeeed2;
+  --dark-square: #769656;
+  --selected: #f6f669;
+  --last-move: #baca44;
+  --target: rgb(0 0 0 / 0.25);
+  --error: #b00020;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0 auto;
+  padding: 1rem;
+  max-width: 64rem;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 16rem minmax(0, 32rem);
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 50rem) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#error {
+  color: var(--error);
+  overflow-wrap: anywhere;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+}
+
+.square {
+  position: relative;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+.square img {
+  width: 90%;
+}
+
+.square.light { background: var(--light-square); }
+.square.dark { background: var(--dark-square); }
+.square.last-move { background: var(--last-move); }
+.square.selected { background: var(--selected); }
+
+.square.target::after {
+  content: "";
+  position: absolute;
+  width: 30%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--target);
+}
