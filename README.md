@@ -4,8 +4,7 @@ Update this README whenever you change the way to install, start or test the pro
 
 ## Submission
 
-If you use GitLab, link to the tag `submission-portfolio-03` in your repository:
-<!-- Replace this comment with the link before you submit. -->
+Portfolio 03: https://gitlab.hrz.tu-chemnitz.de/mepra-at-tu-chemnitz.de/iwe-portfolio-01/-/tree/submission-portfolio-03
 
 ## Requirements
 

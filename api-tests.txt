@@ -1,0 +1,65 @@
+HTTP/1.1 201 Created
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 2557
+Content-Type: application/json
+Date: Mon, 21 Dec 2026 06:01:27 GMT
+Location: /api/games/58c31632-4b50-4818-be2b-5555523f7ff3
+Via: 1.1 Caddy
+
+{"id":"58c31632-4b50-4818-be2b-5555523f7ff3","fen":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","sideToMove":"white","castlingRights":{"white":{"kingside":true,"queenside":true},"black":{"kingside":true,"queenside":true}},"enPassantSquare":null,"halfmoveClock":0,"fullmoveNumber":1,"startPosition":true,"pieces":[{"letter":"r","color":"black","name":"rook","square":"a8"},{"letter":"n","color":"black","name":"knight","square":"b8"},{"letter":"b","color":"black","name":"bishop","square":"c8"},{"letter":"q","color":"black","name":"queen","square":"d8"},{"letter":"k","color":"black","name":"king","square":"e8"},{"letter":"b","color":"black","name":"bishop","square":"f8"},{"letter":"n","color":"black","name":"knight","square":"g8"},{"letter":"r","color":"black","name":"rook","square":"h8"},{"letter":"p","color":"black","name":"pawn","square":"a7"},{"letter":"p","color":"black","name":"pawn","square":"b7"},{"letter":"p","color":"black","name":"pawn","square":"c7"},{"letter":"p","color":"black","name":"pawn","square":"d7"},{"letter":"p","color":"black","name":"pawn","square":"e7"},{"letter":"p","color":"black","name":"pawn","square":"f7"},{"letter":"p","color":"black","name":"pawn","square":"g7"},{"letter":"p","color":"black","name":"pawn","square":"h7"},{"letter":"P","color":"white","name":"pawn","square":"a2"},{"letter":"P","color":"white","name":"pawn","square":"b2"},{"letter":"P","color":"white","name":"pawn","square":"c2"},{"letter":"P","color":"white","name":"pawn","square":"d2"},{"letter":"P","color":"white","name":"pawn","square":"e2"},{"letter":"P","color":"white","name":"pawn","square":"f2"},{"letter":"P","color":"white","name":"pawn","square":"g2"},{"letter":"P","color":"white","name":"pawn","square":"h2"},{"letter":"R","color":"white","name":"rook","square":"a1"},{"letter":"N","color":"white","name":"knight","square":"b1"},{"letter":"B","color":"white","name":"bishop","square":"c1"},{"letter":"Q","color":"white","name":"queen","square":"d1"},{"letter":"K","color":"white","name":"king","square":"e1"},{"letter":"B","color":"white","name":"bishop","square":"f1"},{"letter":"N","color":"white","name":"knight","square":"g1"},{"letter":"R","color":"white","name":"rook","square":"h1"}],"printed":["8 ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜","7 ♟ ♟ ♟ ♟ ♟ ♟ ♟ ♟","6 · · · · · · · ·","5 · · · · · · · ·","4 · · · · · · · ·","3 · · · · · · · ·","2 ♙ ♙ ♙ ♙ ♙ ♙ ♙ ♙","1 ♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖","  a b c d e f g h"],"status":"ongoing","lastMove":null}HTTP/1.1 200 OK
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 2557
+Content-Type: application/json
+Date: Mon, 21 Dec 2026 06:01:40 GMT
+Via: 1.1 Caddy
+
+{"id":"ced34d08-378f-4658-b2c9-197a54fc4033","fen":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","sideToMove":"white","castlingRights":{"white":{"kingside":true,"queenside":true},"black":{"kingside":true,"queenside":true}},"enPassantSquare":null,"halfmoveClock":0,"fullmoveNumber":1,"startPosition":true,"pieces":[{"letter":"r","color":"black","name":"rook","square":"a8"},{"letter":"n","color":"black","name":"knight","square":"b8"},{"letter":"b","color":"black","name":"bishop","square":"c8"},{"letter":"q","color":"black","name":"queen","square":"d8"},{"letter":"k","color":"black","name":"king","square":"e8"},{"letter":"b","color":"black","name":"bishop","square":"f8"},{"letter":"n","color":"black","name":"knight","square":"g8"},{"letter":"r","color":"black","name":"rook","square":"h8"},{"letter":"p","color":"black","name":"pawn","square":"a7"},{"letter":"p","color":"black","name":"pawn","square":"b7"},{"letter":"p","color":"black","name":"pawn","square":"c7"},{"letter":"p","color":"black","name":"pawn","square":"d7"},{"letter":"p","color":"black","name":"pawn","square":"e7"},{"letter":"p","color":"black","name":"pawn","square":"f7"},{"letter":"p","color":"black","name":"pawn","square":"g7"},{"letter":"p","color":"black","name":"pawn","square":"h7"},{"letter":"P","color":"white","name":"pawn","square":"a2"},{"letter":"P","color":"white","name":"pawn","square":"b2"},{"letter":"P","color":"white","name":"pawn","square":"c2"},{"letter":"P","color":"white","name":"pawn","square":"d2"},{"letter":"P","color":"white","name":"pawn","square":"e2"},{"letter":"P","color":"white","name":"pawn","square":"f2"},{"letter":"P","color":"white","name":"pawn","square":"g2"},{"letter":"P","color":"white","name":"pawn","square":"h2"},{"letter":"R","color":"white","name":"rook","square":"a1"},{"letter":"N","color":"white","name":"knight","square":"b1"},{"letter":"B","color":"white","name":"bishop","square":"c1"},{"letter":"Q","color":"white","name":"queen","square":"d1"},{"letter":"K","color":"white","name":"king","square":"e1"},{"letter":"B","color":"white","name":"bishop","square":"f1"},{"letter":"N","color":"white","name":"knight","square":"g1"},{"letter":"R","color":"white","name":"rook","square":"h1"}],"printed":["8 ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜","7 ♟ ♟ ♟ ♟ ♟ ♟ ♟ ♟","6 · · · · · · · ·","5 · · · · · · · ·","4 · · · · · · · ·","3 · · · · · · · ·","2 ♙ ♙ ♙ ♙ ♙ ♙ ♙ ♙","1 ♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖","  a b c d e f g h"],"status":"ongoing","lastMove":null}HTTP/1.1 200 OK
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 83
+Content-Type: application/json
+Date: Mon, 21 Dec 2026 06:01:51 GMT
+Via: 1.1 Caddy
+
+[{"from":"g1","to":"f3","promotion":null},{"from":"g1","to":"h3","promotion":null}]HTTP/1.1 200 OK
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 2612
+Content-Type: application/json
+Date: Mon, 21 Dec 2026 06:02:14 GMT
+Via: 1.1 Caddy
+
+{"id":"ced34d08-378f-4658-b2c9-197a54fc4033","fen":"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1","sideToMove":"black","castlingRights":{"white":{"kingside":true,"queenside":true},"black":{"kingside":true,"queenside":true}},"enPassantSquare":null,"halfmoveClock":0,"fullmoveNumber":1,"startPosition":false,"pieces":[{"letter":"r","color":"black","name":"rook","square":"a8"},{"letter":"n","color":"black","name":"knight","square":"b8"},{"letter":"b","color":"black","name":"bishop","square":"c8"},{"letter":"q","color":"black","name":"queen","square":"d8"},{"letter":"k","color":"black","name":"king","square":"e8"},{"letter":"b","color":"black","name":"bishop","square":"f8"},{"letter":"n","color":"black","name":"knight","square":"g8"},{"letter":"r","color":"black","name":"rook","square":"h8"},{"letter":"p","color":"black","name":"pawn","square":"a7"},{"letter":"p","color":"black","name":"pawn","square":"b7"},{"letter":"p","color":"black","name":"pawn","square":"c7"},{"letter":"p","color":"black","name":"pawn","square":"d7"},{"letter":"p","color":"black","name":"pawn","square":"e7"},{"letter":"p","color":"black","name":"pawn","square":"f7"},{"letter":"p","color":"black","name":"pawn","square":"g7"},{"letter":"p","color":"black","name":"pawn","square":"h7"},{"letter":"P","color":"white","name":"pawn","square":"e4"},{"letter":"P","color":"white","name":"pawn","square":"a2"},{"letter":"P","color":"white","name":"pawn","square":"b2"},{"letter":"P","color":"white","name":"pawn","square":"c2"},{"letter":"P","color":"white","name":"pawn","square":"d2"},{"letter":"P","color":"white","name":"pawn","square":"f2"},{"letter":"P","color":"white","name":"pawn","square":"g2"},{"letter":"P","color":"white","name":"pawn","square":"h2"},{"letter":"R","color":"white","name":"rook","square":"a1"},{"letter":"N","color":"white","name":"knight","square":"b1"},{"letter":"B","color":"white","name":"bishop","square":"c1"},{"letter":"Q","color":"white","name":"queen","square":"d1"},{"letter":"K","color":"white","name":"king","square":"e1"},{"letter":"B","color":"white","name":"bishop","square":"f1"},{"letter":"N","color":"white","name":"knight","square":"g1"},{"letter":"R","color":"white","name":"rook","square":"h1"}],"printed":["8 ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜","7 ♟ ♟ ♟ ♟ ♟ ♟ ♟ ♟","6 · · · · · · · ·","5 · · · · · · · ·","4 · · · · ♙ · · ·","3 · · · · · · · ·","2 ♙ ♙ ♙ ♙ · ♙ ♙ ♙","1 ♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖","  a b c d e f g h"],"status":"ongoing","lastMove":{"from":"e2","to":"e4","promotion":null,"inCheck":false}}HTTP/1.1 200 OK
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 2614
+Content-Type: application/json
+Date: Mon, 21 Dec 2026 06:02:25 GMT
+Via: 1.1 Caddy
+
+{"id":"ced34d08-378f-4658-b2c9-197a54fc4033","fen":"rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2","sideToMove":"white","castlingRights":{"white":{"kingside":true,"queenside":true},"black":{"kingside":true,"queenside":true}},"enPassantSquare":null,"halfmoveClock":0,"fullmoveNumber":2,"startPosition":false,"pieces":[{"letter":"r","color":"black","name":"rook","square":"a8"},{"letter":"n","color":"black","name":"knight","square":"b8"},{"letter":"b","color":"black","name":"bishop","square":"c8"},{"letter":"q","color":"black","name":"queen","square":"d8"},{"letter":"k","color":"black","name":"king","square":"e8"},{"letter":"b","color":"black","name":"bishop","square":"f8"},{"letter":"n","color":"black","name":"knight","square":"g8"},{"letter":"r","color":"black","name":"rook","square":"h8"},{"letter":"p","color":"black","name":"pawn","square":"a7"},{"letter":"p","color":"black","name":"pawn","square":"b7"},{"letter":"p","color":"black","name":"pawn","square":"c7"},{"letter":"p","color":"black","name":"pawn","square":"d7"},{"letter":"p","color":"black","name":"pawn","square":"f7"},{"letter":"p","color":"black","name":"pawn","square":"g7"},{"letter":"p","color":"black","name":"pawn","square":"h7"},{"letter":"p","color":"black","name":"pawn","square":"e5"},{"letter":"P","color":"white","name":"pawn","square":"e4"},{"letter":"P","color":"white","name":"pawn","square":"a2"},{"letter":"P","color":"white","name":"pawn","square":"b2"},{"letter":"P","color":"white","name":"pawn","square":"c2"},{"letter":"P","color":"white","name":"pawn","square":"d2"},{"letter":"P","color":"white","name":"pawn","square":"f2"},{"letter":"P","color":"white","name":"pawn","square":"g2"},{"letter":"P","color":"white","name":"pawn","square":"h2"},{"letter":"R","color":"white","name":"rook","square":"a1"},{"letter":"N","color":"white","name":"knight","square":"b1"},{"letter":"B","color":"white","name":"bishop","square":"c1"},{"letter":"Q","color":"white","name":"queen","square":"d1"},{"letter":"K","color":"white","name":"king","square":"e1"},{"letter":"B","color":"white","name":"bishop","square":"f1"},{"letter":"N","color":"white","name":"knight","square":"g1"},{"letter":"R","color":"white","name":"rook","square":"h1"}],"printed":["8 ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜","7 ♟ ♟ ♟ ♟ · ♟ ♟ ♟","6 · · · · · · · ·","5 · · · · ♟ · · ·","4 · · · · ♙ · · ·","3 · · · · · · · ·","2 ♙ ♙ ♙ ♙ · ♙ ♙ ♙","1 ♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖","  a b c d e f g h"],"status":"ongoing","lastMove":{"from":"e7","to":"e5","promotion":null,"inCheck":false}}HTTP/1.1 400 Bad Request
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 50
+Content-Type: application/json;charset=utf-8
+Date: Mon, 21 Dec 2026 06:02:36 GMT
+Via: 1.1 Caddy
+
+{"error":"The request body must be a JSON object"}HTTP/1.1 404 Not Found
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 50
+Content-Type: application/json;charset=utf-8
+Date: Mon, 21 Dec 2026 06:03:02 GMT
+Via: 1.1 Caddy
+
+{"error":"No game with the ID \"does-not-exist\""}HTTP/1.1 422 Unprocessable Entity
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 39
+Content-Type: application/json;charset=utf-8
+Date: Mon, 21 Dec 2026 06:03:50 GMT
+Via: 1.1 Caddy
+
+{"error":"The move a2-a5 is not legal"}HTTP/1.1 409 Conflict
+Alt-Svc: h3=":8443"; ma=2592000
+Content-Length: 53
+Content-Type: application/json;charset=utf-8
+Date: Mon, 21 Dec 2026 06:04:01 GMT
+Via: 1.1 Caddy
+
+{"error":"The game in this position is already over"}

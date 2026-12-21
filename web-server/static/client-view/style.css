@@ -70,3 +70,61 @@ form {
   border-radius: 50%;
   background: var(--target);
 }
+/* ---- My own design lavender theme big board ---- */
+:root {
+  --light-square: #F8F3EA;
+  --dark-square: #C5A9D8;
+  --selected: #B99ACF;
+  --last-move: #E5D2F0;
+  --target: rgb(118 81 140 / 0.55);
+  --board-size: min(80vh, 94vw);
+  font-size: 20px;
+}
+
+body {
+  max-width: none;
+  background: #FBF7F1;
+  color: #3d2a4a;
+}
+
+main {
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+
+form,
+#status,
+#error,
+#moves {
+  width: var(--board-size);
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1.1rem;
+}
+
+form input,
+form button {
+  font-size: 1rem;
+  padding: 0.6rem;
+  border-radius: 8px;
+}
+
+form input {
+  border: 2px solid #B99ACF;
+}
+
+form button {
+  background: #76518C;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+#board {
+  width: var(--board-size);
+  margin: 0 auto;
+  border: 6px solid #76518C;
+  border-radius: 10px;
+  overflow: hidden;
+}
