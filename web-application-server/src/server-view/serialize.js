@@ -48,3 +48,19 @@ export function serializeFenError(error) {
     found: error.found,
   };
 }
+// Board feilds from Portfolio 1 + game ID status and the last move (with inCheck)
+export function serializeGame(game) {
+  const board = serializeBoard(game.board);
+  return {
+    id: game.id,
+    ...board,
+    enPassantSquare: board.enPassantSquare === "-" ? null : board.enPassantSquare,
+    status: game.status,
+    lastMove: game.lastMove && {
+      from: game.lastMove.from,
+      to: game.lastMove.to,
+      promotion: game.lastMove.promotion,
+      inCheck: game.lastMove.inCheck,
+    },
+  };
+}
