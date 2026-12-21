@@ -1,10 +1,11 @@
-# Chess API
+# Chess
+
+Update this README whenever you change the way to install, start or test the project, e.g. a new port, an additional dependency or another start command.
 
 ## Submission
 
-If you use GitLab, link to the tag `submission-portfolio-01` in your repository: https://gitlab.hrz.tu-chemnitz.de/mepra-at-tu-chemnitz.de/iwe-portfolio-01/-/tree/submission-portfolio-01
-
-Portfolio 02 – link to the tag `submission-portfolio-02`: https://gitlab.hrz.tu-chemnitz.de/mepra-at-tu-chemnitz.de/iwe-portfolio-01/-/tree/submission-portfolio-02
+If you use GitLab, link to the tag `submission-portfolio-03` in your repository:
+<!-- Replace this comment with the link before you submit. -->
 
 ## Requirements
 
@@ -14,7 +15,17 @@ Portfolio 02 – link to the tag `submission-portfolio-02`: https://gitlab.hrz.t
 
 ## Running
 
-Start the web application server in the folder `web-application-server`:
+Start the move generator in the folder `move-generator`:
+
+```sh
+cd move-generator
+bun install
+bun run dev
+```
+
+It listens for gRPC on `127.0.0.1:50051` and restarts whenever a file changes.
+
+Start the web application server in a second terminal, in the folder `web-application-server`:
 
 ```sh
 cd web-application-server
@@ -23,21 +34,20 @@ bun run dev
 ```
 
 It listens on `127.0.0.1:3000` and restarts whenever a file changes.
-It starts once `src/controller/api.js` and `src/server-view/serialize.js` exist, which `src/app.js` imports.
 
-Start the web server in a second terminal, from this folder:
+Start the web server in a third terminal, from this folder:
 
 ```sh
 caddy run --config web-server/Caddyfile
 ```
 
 Caddy serves `https://localhost:8443` with its own certificate, which your browser and your HTTP client flag as untrusted.
-It forwards every request under `/api/` to the web application server.
-Stop either server with `Ctrl+C`.
+It serves the page at `https://localhost:8443/` and forwards every request under `/api/` to the web application server.
+Stop each server with `Ctrl+C`.
 
 ## Testing
 
 ```sh
-xh get --verify=no https://localhost:8443/api/board/square square==e1
-curl -k "https://localhost:8443/api/board/square?square=e1"
+xh post --verify=no https://localhost:8443/api/games
+curl -k -X POST https://localhost:8443/api/games
 ```

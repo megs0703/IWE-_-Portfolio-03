@@ -45,18 +45,32 @@ function material(chess) {
   return score;
 }
 
-function negamax(chess, depth) {
+// Captures of valuable pieces by cheap ones come first, so that alpha-beta cuts off early.
+const gain = (move) =>
+  (move.captured ? 10 * VALUES[move.captured] - VALUES[move.piece] : 0) + (move.promotion ? VALUES[move.promotion] : 0);
+
+// The search uses the internal move API of chess.js: the public moves({ verbose: true })
+// and move() compute two FEN strings per move, which makes the search about 50 times slower.
+function orderedMoves(chess) {
+  return chess._moves().sort((a, b) => gain(b) - gain(a));
+}
+
+// Negamax with alpha-beta pruning. A score outside (alpha, beta) is only a bound, which is
+// enough to tell that a move is no better than one found before.
+function negamax(chess, depth, alpha, beta) {
+  const moves = orderedMoves(chess);
   // Adding the remaining depth prefers the faster mate.
-  if (chess.isCheckmate()) return -(MATE + depth);
-  if (chess.isDraw()) return 0;
+  if (moves.length === 0) return chess.inCheck() ? -(MATE + depth) : 0;
+  if (chess.isInsufficientMaterial() || chess.isDrawByFiftyMoves()) return 0;
   if (depth === 0) return material(chess);
-  let best = -Infinity;
-  for (const move of chess.moves({ verbose: true })) {
-    chess.move(move);
-    best = Math.max(best, -negamax(chess, depth - 1));
-    chess.undo();
+  for (const move of moves) {
+    chess._makeMove(move);
+    const score = -negamax(chess, depth - 1, -beta, -alpha);
+    chess._undoMove();
+    if (score > alpha) alpha = score;
+    if (alpha >= beta) break;
   }
-  return best;
+  return alpha;
 }
 
 /**
@@ -88,21 +102,23 @@ export function validateMove(fen, { from, to, promotion } = {}) {
 }
 
 /**
- * Picks a move for the side to move by searching `depth` half-moves ahead (1 to 3).
+ * Picks a move for the side to move by searching `depth` half-moves ahead (1 to 6).
  * Throws GameOver if the side to move has no legal move left.
  * engineMove(fen) → { move: { from: "e7", to: "e5", promotion: null }, position: { fen: "…", inCheck: false, status: "ongoing" } }
  */
-export function engineMove(fen, depth = 2) {
+export function engineMove(fen, depth = 3) {
   const chess = load(fen);
-  if (!Number.isInteger(depth) || depth < 1 || depth > 3) throw new InvalidInput(`depth must be 1, 2 or 3, not ${depth}`);
+  if (!Number.isInteger(depth) || depth < 1 || depth > 6) throw new InvalidInput(`depth must be from 1 to 6, not ${depth}`);
   const moves = chess.moves({ verbose: true });
   if (moves.length === 0) throw new GameOver(`the game is over (${statusOf(chess)})`);
 
+  // Scores are whole numbers, so the window above bestScore - 1 still scores every move
+  // that ties with the best one exactly. Among those, the engine picks one at random.
   let bestScore = -Infinity;
   let best = [];
   for (const move of moves) {
     chess.move(move);
-    const score = -negamax(chess, depth - 1);
+    const score = -negamax(chess, depth - 1, -Infinity, -(bestScore - 1));
     chess.undo();
     if (score > bestScore) [bestScore, best] = [score, [move]];
     else if (score === bestScore) best.push(move);
