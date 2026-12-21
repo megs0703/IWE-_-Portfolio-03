@@ -41,3 +41,24 @@ export { FenError };
 //     this.marker = marker;
 //   }
 // }
+
+
+// The requested game ID does not exist (or the server was restarted).
+export class GameNotFoundError extends Error {
+  name = "GameNotFoundError";
+}
+
+// The move is not allowed in the current position.
+export class IllegalMoveError extends Error {
+  name = "IllegalMoveError";
+}
+
+// The game is already over (or a new game was started from a finished position).
+export class GameFinishedError extends Error {
+  name = "GameFinishedError";
+}
+
+// The request body is not a JSON object.
+export class InvalidBodyError extends Error {
+  name = "InvalidBodyError";
+}
